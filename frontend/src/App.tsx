@@ -1,4 +1,5 @@
-import { FormEvent, useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
+import type { FormEvent } from 'react'
 
 type Transaction = { id: string; date: string; merchant: string; category: string; amount: number; currency: string; note: string }
 type Account = { name: string; holder: string; number: string; balance: number; currency: string; as_of: string }
@@ -110,3 +111,4 @@ export default function App() {
     </div>
   )
 }
+
